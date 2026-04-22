@@ -172,3 +172,8 @@ For additional details, please refer to the blog post [Hello DCO, Goodbye CLA: S
 ## License
 
 The Spring PetClinic sample application is released under version 2.0 of the [Apache License](https://www.apache.org/licenses/LICENSE-2.0).
+## Description
+This is a Spring Boot based web application designed to manage pet clinic operations. 
+It allows users to manage pet details, owners, and veterinary visits efficiently.
+
+This project is inspired by Spring PetClinic and enhanced with additional features such as appointment booking, vaccination tracking, and an improved user interface.
